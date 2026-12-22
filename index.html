@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anushka Nagar | Portfolio</title>
+  <meta name="description" content="Portfolio of Anushka Nagar, a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning, showcasing her skills, projects, coding journey, and interests.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+
+  <!-- WebGL Background Scene for 3D Glass Shards & Particles -->
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-noise-layer" aria-hidden="true"></div>
+
+  <!-- Custom Kinetic Magnetic Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- Top Persistent HUD Header (Coordinates & Dimensions Removed) -->
+  <header class="hud-header">
+    <button type="button" class="brand-mark" id="brand-logo" aria-label="Return to Home">
+      <span class="brand-title">justAnushka<span class="accent-dot">.</span></span>
+      <span class="brand-role">B.Tech CSE · AI &amp; ML</span>
+    </button>
+
+    <div class="hud-controls">
+      <button type="button" class="hud-btn shatter-trigger" id="shatter-now-btn" title="Scatter glass shards and fragment perspective">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+        </svg>
+        <span class="hud-btn-label">Shatter Shards</span>
+      </button>
+
+      <button type="button" class="hud-btn audio-btn" id="audio-toggle-btn" title="Toggle generative ambient soundscape" aria-pressed="false">
+        <span class="audio-waves" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="hud-btn-label" id="audio-btn-label">Ambient Sound</span>
+      </button>
+
+      <button
+        type="button"
+        class="hud-btn mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <span class="icon-sm" id="mobile-menu-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile / Tablet Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav-header">
+      <span class="brand-title">justAnushka<span class="accent-dot">.</span></span>
+      <button type="button" class="modal-close-btn mobile-nav-close" id="mobile-nav-close" aria-label="Close navigation menu">✕</button>
+    </div>
+    <div class="mobile-nav-list">
+      <button type="button" class="mobile-nav-link active" data-index="0"><span class="milestone-idx">01</span><span>Home</span></button>
+      <button type="button" class="mobile-nav-link" data-index="1"><span class="milestone-idx">02</span><span>About Me</span></button>
+      <button type="button" class="mobile-nav-link" data-index="2"><span class="milestone-idx">03</span><span>Technical Skills</span></button>
+      <button type="button" class="mobile-nav-link" data-index="3"><span class="milestone-idx">04</span><span>Coding Profiles</span></button>
+      <button type="button" class="mobile-nav-link" data-index="4"><span class="milestone-idx">05</span><span>Projects</span></button>
+      <button type="button" class="mobile-nav-link" data-index="5"><span class="milestone-idx">06</span><span>Hobbies &amp; Interests</span></button>
+      <button type="button" class="mobile-nav-link" data-index="6"><span class="milestone-idx">07</span><span>Contact</span></button>
+    </div>
+  </nav>
+
+  <!-- Preserved 6-Step Cinematic Opening Sequence -->
+  <aside class="opening-curtain" aria-label="Cinematic Opening Sequence">
+    <div class="curtain-centerpiece">
+      <div class="curtain-character-preview">
+        <img src="/assets/anushka_character.jpg" alt="Illustrated character portrait of Anushka Nagar" width="150" height="150">
+      </div>
+
+      <h1 class="curtain-title" aria-label="justAnushka.">
+        <span class="glyph">j</span>
+        <span class="glyph">u</span>
+        <span class="glyph">s</span>
+        <span class="glyph">t</span>
+        <span class="glyph">A</span>
+        <span class="glyph">n</span>
+        <span class="glyph">u</span>
+        <span class="glyph">s</span>
+        <span class="glyph">h</span>
+        <span class="glyph">k</span>
+        <span class="glyph">a</span>
+        <span class="glyph" style="color: var(--color-accent-blue);">.</span>
+      </h1>
+
+      <div class="curtain-signature-wrapper">
+        <svg class="signature-svg" viewBox="0 0 420 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="intro-signature-path" d="M 30 95 C 45 40, 60 15, 80 18 C 95 20, 95 95, 110 95 C 125 95, 135 60, 150 60 C 165 60, 175 90, 190 90 C 205 90, 215 65, 230 65 C 245 65, 255 92, 275 88 C 295 84, 305 45, 320 50 C 335 55, 330 95, 350 90 C 370 85, 385 65, 400 65 M 50 110 Q 230 118 410 102 M 412 98 A 2 2 0 1 1 412 102" stroke="#222321" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray: 1200; stroke-dashoffset: 1200;" />
+        </svg>
+      </div>
+
+      <div class="curtain-status">
+        <svg class="curtain-progress-ring" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14"></circle>
+          <circle class="progress-val" cx="16" cy="16" r="14"></circle>
+        </svg>
+        <span>INITIALIZING CONTINUUM</span>
+      </div>
+
+      <button type="button" id="skip-intro-btn" class="hud-btn skip-intro-btn">
+        Skip Intro ➔
+      </button>
+    </div>
+  </aside>
+
+  <!-- The Horizontal Viewport Container (Switches cleanly to vertical flow on mobile/tablet) -->
+  <main class="horizontal-viewport" id="horizontal-viewport">
+    <div class="horizontal-track" id="horizontal-track">
+
+      <!-- 01. HOME / INTRODUCTION -->
+      <section class="environment-panel panel-hero" id="env-home" aria-label="01 - Home and Introduction">
+        <div class="hero-composition">
+          <div class="hero-editorial-left">
+            <div class="hero-tag" id="hero-eyebrow">Personal Portfolio</div>
+
+            <h2 class="hero-headline" id="hero-greeting">
+              Hi, I'm <br>
+              <span class="highlight-word">Anushka Nagar.</span>
+            </h2>
+
+            <div class="signature-row">
+              <svg class="signature-svg" viewBox="0 0 420 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Handwritten signature of Anushka Nagar">
+                <path class="hero-signature-path" d="M 30 95 C 45 40, 60 15, 80 18 C 95 20, 95 95, 110 95 C 125 95, 135 60, 150 60 C 165 60, 175 90, 190 90 C 205 90, 215 65, 230 65 C 245 65, 255 92, 275 88 C 295 84, 305 45, 320 50 C 335 55, 330 95, 350 90 C 370 85, 385 65, 400 65 M 50 110 Q 230 118 410 102 M 412 98 A 2 2 0 1 1 412 102" stroke="#222321" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <div class="signature-caption">
+                <span id="sig-cap-top">Anushka Nagar</span>
+                <span class="sig-cap-sub" id="sig-cap-bottom">CSE Undergraduate · AI &amp; ML</span>
+              </div>
+            </div>
+
+            <p class="hero-academic" id="hero-academic">
+              A sophomore pursuing B.Tech in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning.
+            </p>
+
+            <p class="hero-manifesto" id="hero-supporting">
+              I enjoy solving problems, exploring how technology works, and turning what I learn into things I can build.
+            </p>
+
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="btn-explore-about">
+                <span>About Me</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <button type="button" class="btn-secondary" id="btn-explore-profiles">
+                Coding Profiles
+              </button>
+            </div>
+          </div>
+
+          <!-- Preserved Central Character Stage -->
+          <div class="hero-character-stage">
+            <div class="character-sculptural-frame" aria-hidden="true"></div>
+            <div class="character-glass-ring" aria-hidden="true"></div>
+
+            <button type="button" class="character-card-container" id="character-card" aria-label="Interactive illustrated portrait of Anushka Nagar. Click to scatter glass shards.">
+              <img
+                src="/assets/anushka_character_cutout.png"
+                alt="Illustrated character portrait of Anushka Nagar smiling in a blue checkered top"
+                class="character-illustration-cutout"
+              >
+
+              <span class="character-badge-floating" aria-hidden="true">
+                <span class="badge-pulse"></span>
+                <span class="badge-copy">
+                  <span class="badge-text">Interactive Presence</span>
+                  <span class="badge-sub">Click to scatter shards</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. ABOUT ME -->
+      <section class="environment-panel panel-about" id="env-about" aria-label="02 - About Me">
+        <div id="about-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+      <!-- 03. TECHNICAL SKILLS -->
+      <section class="environment-panel panel-skills" id="env-skills" aria-label="03 - Technical Skills">
+        <div id="skills-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+      <!-- 04. CODING PROFILES & STATISTICS -->
+      <section class="environment-panel panel-profiles" id="env-profiles" aria-label="04 - Coding Profiles and Statistics">
+        <div id="profiles-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+      <!-- 05. PROJECTS -->
+      <section class="environment-panel panel-projects" id="env-projects" aria-label="05 - Projects">
+        <div id="projects-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+      <!-- 06. HOBBIES & INTERESTS -->
+      <section class="environment-panel panel-hobbies" id="env-hobbies" aria-label="06 - Hobbies and Interests">
+        <div id="hobbies-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+      <!-- 07. CONTACT -->
+      <section class="environment-panel panel-contact" id="env-contact" aria-label="07 - Contact">
+        <div id="contact-section-content" class="panel-dynamic-mount"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Bottom Persistent HUD Footer & Navigation (All 7 Milestones) -->
+  <footer class="hud-footer">
+    <nav class="timeline-nav" aria-label="Portfolio sections navigation">
+      <button type="button" class="nav-milestone active" data-index="0" aria-current="true">
+        <span class="milestone-idx">01</span>
+        <span>Home</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="1">
+        <span class="milestone-idx">02</span>
+        <span>About</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="2">
+        <span class="milestone-idx">03</span>
+        <span>Skills</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="3">
+        <span class="milestone-idx">04</span>
+        <span>Profiles</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="4">
+        <span class="milestone-idx">05</span>
+        <span>Projects</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="5">
+        <span class="milestone-idx">06</span>
+        <span>Hobbies</span>
+      </button>
+      <button type="button" class="nav-milestone" data-index="6">
+        <span class="milestone-idx">07</span>
+        <span>Contact</span>
+      </button>
+    </nav>
+
+    <div class="progress-track-wrapper">
+      <div class="scroll-track" role="presentation" title="Click to jump along portfolio">
+        <div class="scroll-thumb"></div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-hint-label">SCROLL</span>
+        <span class="scroll-hint-arrow">➔</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modern Web Guidance Compliant Project Details Dialog -->
+  <dialog class="case-study-dialog" id="case-study-modal" aria-labelledby="modal-title">
+    <div class="modal-inner-container">
+      <div class="modal-header-hero" id="modal-hero-media">
+        <canvas id="modal-canvas" width="800" height="220"></canvas>
+        <img id="modal-image" class="modal-hero-image" alt="" hidden>
+        <button type="button" class="modal-close-btn" aria-label="Close project details" title="Close">✕</button>
+      </div>
+      <div class="modal-content-body">
+        <div class="modal-meta-bar">
+          <span class="domain" id="modal-domain">Project</span>
+          <span aria-hidden="true">•</span>
+          <span class="year" id="modal-year">Published</span>
+        </div>
+        <h2 class="modal-title" id="modal-title">Project Title</h2>
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="modal-grid-details">
+          <div class="modal-detail-block">
+            <h4>Technologies</h4>
+            <p id="modal-stack"></p>
+          </div>
+          <div class="modal-detail-block">
+            <h4>Status</h4>
+            <p id="modal-status"></p>
+          </div>
+        </div>
+
+        <div class="modal-actions-row" id="modal-actions"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
