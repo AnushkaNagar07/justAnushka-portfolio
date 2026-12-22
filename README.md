@@ -1,6 +1,16 @@
 # justAnushka.
 
-Hey! I'm **Anushka Nagar**, a B.Tech student in Computer Science and Engineering, specialising in **Artificial Intelligence and Machine Learning**.
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/AnushkaNagar07/justAnushka-portfolio/main/public/assets/anushka_character.jpg" alt="Anushka's illustrated character" width="220" />
+
+### Hey, I'm Anushka.
+
+B.Tech student · Computer Science & Engineering · AI & Machine Learning
+
+[About](#a-little-about-me) · [Projects](#things-ive-worked-on) · [What I use](#a-few-tools-i-used-here) · [Say hello](#want-to-say-hello)
+
+</div>
 
 This is my little corner of the internet — part introduction, part collection of things I've made, and part work in progress. I'm still learning, trying things out, and figuring out what I enjoy building. This portfolio is meant to grow along with me.
 
@@ -32,17 +42,34 @@ The site uses a horizontal, scroll-led layout instead of the usual stack of port
 
 An AI-powered storytelling project built around one question: *what if things had happened differently?* The idea is to let people explore alternate realities through branching stories and interactive environments.
 
+<div align="center">
+
+<a href="https://split-reality-bice.vercel.app/">
+  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/crossroads.jpg" alt="Split Reality — four roads opening into different possibilities" width="100%" />
+</a>
+
+<sub>One moment, a few different directions. Click the image to visit Split Reality.</sub>
+
+</div>
+
+A few of the visual directions from the project:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/rose.jpg" alt="Rose-coloured alternate path" width="23%" />
+  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/peach.jpg" alt="Peach-coloured alternate path" width="23%" />
+  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/sage.jpg" alt="Sage-coloured alternate path" width="23%" />
+  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/lavender.jpg" alt="Lavender-coloured alternate path" width="23%" />
+</p>
+
 - **Built with:** React, TypeScript, Three.js, React Three Fiber, Tailwind CSS, Gemini API, and Supabase
-- **[Explore the code](https://github.com/AnushkaNagar07/SplitReality)**
-- **[Visit the project](https://split-reality-bice.vercel.app/)**
+- **[Explore the code](https://github.com/AnushkaNagar07/SplitReality)** · **[Visit the project](https://split-reality-bice.vercel.app/)**
 
 ### NUKKAD
 
 A hyperlocal marketplace concept that aims to make it easier to discover nearby street vendors and small businesses. It brings product discovery and customer/vendor experiences into one place.
 
 - **Built with:** React, TypeScript, Tailwind CSS, Express, Gemini API, and Vite
-- **[Explore the code](https://github.com/Printmyname07/NUKKAD)**
-- **[Visit the project](https://nukkad-tau.vercel.app/)**
+- **[Explore the code](https://github.com/Printmyname07/NUKKAD)** · **[Visit the project](https://nukkad-tau.vercel.app/)**
 
 These projects are part of my learning and building journey. I'm still improving, experimenting, and learning something new with each one.
 
@@ -54,9 +81,10 @@ These projects are part of my learning and building journey. I'm still improving
 - **Vite** for the development setup and build process
 - **Lucide** for icons
 
-## Run it on your machine
+<details>
+<summary><strong>Curious about running it locally?</strong></summary>
 
-If you'd like to explore the code locally, you'll need [Node.js](https://nodejs.org/) and npm.
+You'll need [Node.js](https://nodejs.org/) and npm.
 
 ```bash
 git clone https://github.com/AnushkaNagar07/justAnushka-portfolio.git
@@ -65,7 +93,7 @@ npm install
 npm run dev
 ```
 
-Vite will print a local address in the terminal — open that in your browser.
+Vite will print a local address in the terminal — open it in your browser.
 
 To make a production build:
 
@@ -73,6 +101,8 @@ To make a production build:
 npm run build
 npm run preview
 ```
+
+</details>
 
 ## Want to say hello?
 
@@ -82,6 +112,10 @@ npm run preview
 
 ---
 
+<div align="center">
+
 *Still learning, still building, and probably tweaking this portfolio again soon.*
 
 **— Anushka**
+
+</div>
