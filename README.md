@@ -2,87 +2,111 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AnushkaNagar07/justAnushka-portfolio/main/public/assets/anushka_character.jpg" alt="Anushka's illustrated character" width="220" />
+<img src="https://raw.githubusercontent.com/AnushkaNagar07/justAnushka-portfolio/main/public/assets/anushka_character.jpg" alt="Anushka's illustrated character" width="190" />
 
 ### Hey, I'm Anushka.
 
 B.Tech student · Computer Science & Engineering · AI & Machine Learning
 
-[About](#a-little-about-me) · [Projects](#things-ive-worked-on) · [What I use](#a-few-tools-i-used-here) · [Say hello](#want-to-say-hello)
+[Get to know me](#a-little-about-me) · [See what I've made](#things-ive-worked-on) · [Find me elsewhere](#want-to-say-hello)
+
+*Welcome in. Have a look around — there's no particular order to this.*
 
 </div>
 
-This is my little corner of the internet — part introduction, part collection of things I've made, and part work in progress. I'm still learning, trying things out, and figuring out what I enjoy building. This portfolio is meant to grow along with me.
+I'm a student who likes making things, figuring out how they work, and occasionally wondering why something that worked five minutes ago has stopped working. This is where I keep a little of that journey: what I'm learning, what I've built, and the things I enjoy outside a screen.
+
+## Pick a place to start
+
+<details>
+<summary><strong>👋 I'd like to know a little about you</strong></summary>
+
+Head to [A little about me](#a-little-about-me) — the short version of who I am and what I'm learning.
+
+</details>
+
+<details>
+<summary><strong>🛠️ Show me something you've built</strong></summary>
+
+Skip ahead to [Split Reality and NUKKAD](#things-ive-worked-on), two projects I've been learning a lot from.
+
+</details>
+
+<details>
+<summary><strong>🎧 What do you do when you're not coding?</strong></summary>
+
+A little badminton, the occasional Sudoku, and reading a book every now and then. More in [A little about me](#a-little-about-me).
+
+</details>
 
 ## A little about me
 
 I like understanding how things work, breaking problems into smaller pieces, and turning ideas into something I can actually interact with.
 
-Right now, I'm strengthening my programming fundamentals, exploring web development, and learning more about AI and machine learning. I enjoy the process of building something, getting stuck, figuring out why it doesn't work, and finally seeing it come together.
+Right now, I'm strengthening my programming fundamentals, exploring web development, and learning more about AI and machine learning. I enjoy the whole process — having an idea, getting stuck, searching for the tiny thing I missed, and finally seeing it come together.
 
-And when I'm away from the screen? I play badminton, solve the occasional Sudoku, and read a book every now and then. Nothing too fancy — just things I enjoy.
+Away from the screen, you'll probably find me playing badminton, solving a Sudoku, or reading a few pages of a book. I'm not claiming to be an expert at any of those. I just enjoy them.
 
-## What's inside?
+<details>
+<summary><strong>What I'm focusing on these days</strong></summary>
 
-The portfolio is arranged as a small journey through different parts of me:
+- Getting more comfortable with programming and problem-solving.
+- Building projects that make me learn beyond tutorials.
+- Exploring how AI can become part of useful, interactive experiences.
+- Making my work a little better with each iteration.
 
-- **Home** — a quick hello, with my illustrated character.
-- **About me** — my background and what I'm currently learning.
-- **Technical skills** — the languages and tools I've been exploring.
-- **Coding profiles** — places where I practise and keep track of my coding journey.
-- **Projects** — a couple of ideas I've been working on.
-- **Hobbies & interests** — a little bit of life outside coding.
-- **Contact** — if you'd like to get in touch.
-
-The site uses a horizontal, scroll-led layout instead of the usual stack of portfolio sections. I wanted exploring it to feel a little more like moving through a space than scrolling through a résumé.
+</details>
 
 ## Things I've worked on
 
+I like projects that start with a simple question and leave room to experiment. These are two I've spent time building.
+
 ### Split Reality
 
-An AI-powered storytelling project built around one question: *what if things had happened differently?* The idea is to let people explore alternate realities through branching stories and interactive environments.
+**What if one moment had gone differently?**
 
-<div align="center">
-
-<a href="https://split-reality-bice.vercel.app/">
-  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/crossroads.jpg" alt="Split Reality — four roads opening into different possibilities" width="100%" />
-</a>
-
-<sub>One moment, a few different directions. Click the image to visit Split Reality.</sub>
-
-</div>
-
-A few of the visual directions from the project:
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/rose.jpg" alt="Rose-coloured alternate path" width="23%" />
-  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/peach.jpg" alt="Peach-coloured alternate path" width="23%" />
-  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/sage.jpg" alt="Sage-coloured alternate path" width="23%" />
-  <img src="https://raw.githubusercontent.com/AnushkaNagar07/SplitReality/main/docs/lavender.jpg" alt="Lavender-coloured alternate path" width="23%" />
-</p>
+Split Reality is an AI-powered storytelling project built around that question. You enter a situation, explore alternate possibilities, and follow the story that comes from a different choice. I wanted it to feel less like filling out a form and more like stepping into another version of a moment.
 
 - **Built with:** React, TypeScript, Three.js, React Three Fiber, Tailwind CSS, Gemini API, and Supabase
-- **[Explore the code](https://github.com/AnushkaNagar07/SplitReality)** · **[Visit the project](https://split-reality-bice.vercel.app/)**
+- **[Visit Split Reality](https://split-reality-bice.vercel.app/)** · [Explore the code](https://github.com/AnushkaNagar07/SplitReality)
+
+<details>
+<summary><strong>A little more about the idea</strong></summary>
+
+The starting point is usually something personal and familiar — a message you didn't send, a decision you keep replaying, or a simple *what if?* The app turns that prompt into alternate storylines that you can explore and continue.
+
+</details>
 
 ### NUKKAD
 
-A hyperlocal marketplace concept that aims to make it easier to discover nearby street vendors and small businesses. It brings product discovery and customer/vendor experiences into one place.
+**A neighborhood marketplace, with local vendors in mind.**
+
+NUKKAD is a hyperlocal marketplace concept focused on helping people discover nearby street vendors and small businesses. The project explores separate customer and vendor experiences, bringing product discovery and shop management into one place.
 
 - **Built with:** React, TypeScript, Tailwind CSS, Express, Gemini API, and Vite
-- **[Explore the code](https://github.com/Printmyname07/NUKKAD)** · **[Visit the project](https://nukkad-tau.vercel.app/)**
+- **[Visit NUKKAD](https://nukkad-tau.vercel.app/)** · [Explore the code](https://github.com/Printmyname07/NUKKAD)
 
-These projects are part of my learning and building journey. I'm still improving, experimenting, and learning something new with each one.
+<details>
+<summary><strong>Why this one?</strong></summary>
+
+Local shops are part of everyday life, but finding what's available nearby isn't always straightforward. NUKKAD explores how a simple digital marketplace could make that connection easier.
+
+</details>
+
+Both projects are works in progress in their own way. I've learned a lot from building them, and there are always things I'd like to improve.
 
 ## A few tools I used here
 
-- **HTML, CSS, and JavaScript** for the structure, styling, and interactions
-- **GSAP** for animation and scroll-based movement
-- **Three.js** for the WebGL and 3D elements
-- **Vite** for the development setup and build process
-- **Lucide** for icons
+This portfolio is built with:
+
+- **HTML, CSS, and JavaScript** — the structure, styling, and interactions.
+- **GSAP** — animation and scroll-based movement.
+- **Three.js** — the 3D elements.
+- **Vite** — the development setup and build process.
+- **Lucide** — icons.
 
 <details>
-<summary><strong>Curious about running it locally?</strong></summary>
+<summary><strong>Want to run the portfolio on your own machine?</strong></summary>
 
 You'll need [Node.js](https://nodejs.org/) and npm.
 
@@ -106,6 +130,8 @@ npm run preview
 
 ## Want to say hello?
 
+I'm always happy to connect, talk about projects, or hear what you're building.
+
 - **GitHub:** [AnushkaNagar07](https://github.com/AnushkaNagar07)
 - **LinkedIn:** [Anushka Nagar](https://www.linkedin.com/in/anushka--nagar/)
 - **Email:** [nagar.anushka07@gmail.com](mailto:nagar.anushka07@gmail.com)
@@ -114,7 +140,7 @@ npm run preview
 
 <div align="center">
 
-*Still learning, still building, and probably tweaking this portfolio again soon.*
+*Thanks for making it this far. I'm still learning, still building, and probably tweaking this portfolio again soon.*
 
 **— Anushka**
 
