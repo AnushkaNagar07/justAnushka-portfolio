@@ -1,140 +1,87 @@
-<!--
-  justAnushka. — README
-  Portfolio of Anushka Nagar
--->
+# justAnushka.
 
-<div align="center">
-  <img src="public/assets/anushka_character.jpg" alt="Illustrated portrait of Anushka Nagar" width="180" />
+Hey! I'm **Anushka Nagar**, a B.Tech student in Computer Science and Engineering, specialising in **Artificial Intelligence and Machine Learning**.
 
-  <h1>justAnushka<span>.</span></h1>
-  <p><strong>A little corner of the internet, built to tell my story.</strong></p>
-  <p>
-    <a href="https://github.com/AnushkaNagar07">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/anushka--nagar/">LinkedIn</a> ·
-    <a href="mailto:nagar.anushka07@gmail.com">Email</a>
-  </p>
-</div>
+This is my little corner of the internet — part introduction, part collection of things I've made, and part work in progress. I'm still learning, trying things out, and figuring out what I enjoy building. This portfolio is meant to grow along with me.
 
----
+## A little about me
 
-## About the portfolio
+I like understanding how things work, breaking problems into smaller pieces, and turning ideas into something I can actually interact with.
 
-Hey, I'm **Anushka Nagar** — a B.Tech Computer Science and Engineering undergraduate specialising in **Artificial Intelligence and Machine Learning**.
+Right now, I'm strengthening my programming fundamentals, exploring web development, and learning more about AI and machine learning. I enjoy the process of building something, getting stuck, figuring out why it doesn't work, and finally seeing it come together.
 
-This portfolio is my interactive introduction: a place to explore what I'm learning, the things I'm building, the problems I enjoy solving, and a few things I like outside the screen.
+And when I'm away from the screen? I play badminton, solve the occasional Sudoku, and read a book every now and then. Nothing too fancy — just things I enjoy.
 
-Rather than a conventional collection of pages, the experience is designed as a horizontally moving visual journey, with a custom illustrated character, glass-inspired details, and an immersive interface.
+## What's inside?
 
-## A glimpse
+The portfolio is arranged as a small journey through different parts of me:
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="public/assets/anushka_character.jpg" alt="Anushka's illustrated character portrait" width="100%" />
-        <sub><strong>The introduction</strong></sub>
-      </td>
-      <td align="center" width="50%">
-        <img src="public/assets/anushka_character_cutout.png" alt="Transparent character illustration used in the interactive scene" width="100%" />
-        <sub><strong>The character cutout</strong></sub>
-      </td>
-    </tr>
-  </table>
-  <sub>Portfolio character artwork used in the opening and interactive visual experience.</sub>
-</div>
+- **Home** — a quick hello, with my illustrated character.
+- **About me** — my background and what I'm currently learning.
+- **Technical skills** — the languages and tools I've been exploring.
+- **Coding profiles** — places where I practise and keep track of my coding journey.
+- **Projects** — a couple of ideas I've been working on.
+- **Hobbies & interests** — a little bit of life outside coding.
+- **Contact** — if you'd like to get in touch.
 
-## Explore
+The site uses a horizontal, scroll-led layout instead of the usual stack of portfolio sections. I wanted exploring it to feel a little more like moving through a space than scrolling through a résumé.
 
-The portfolio is organised into seven chapters:
-
-| Chapter | What you'll find |
-| --- | --- |
-| **01 — Home** | Introduction and illustrated opening experience |
-| **02 — About Me** | My background, interests, and learning journey |
-| **03 — Technical Skills** | Programming languages, database, and web fundamentals |
-| **04 — Coding Profiles** | Links and coding activity across platforms |
-| **05 — Projects** | Selected things I've worked on |
-| **06 — Hobbies & Interests** | A few things I enjoy away from coding |
-| **07 — Contact** | Ways to connect |
-
-## Tech stack
-
-- **HTML5** — page structure
-- **CSS3** — styling, layouts, and responsive presentation
-- **JavaScript (ES modules)** — interactions and application logic
-- **GSAP** — animation and scroll choreography
-- **Three.js** — WebGL / 3D scene work
-- **Vite** — local development and production builds
-- **Lucide** — interface icons
-
-## Featured projects
+## Things I've worked on
 
 ### Split Reality
-An AI-powered storytelling platform that turns everyday “what if” scenarios into interactive alternate realities with branching narratives and immersive 3D environments.
 
-- **Technologies:** React, TypeScript, Three.js, React Three Fiber, Tailwind CSS, Gemini API, Supabase
-- **Code:** [GitHub repository](https://github.com/AnushkaNagar07/SplitReality)
-- **Live experience:** [split-reality-bice.vercel.app](https://split-reality-bice.vercel.app/)
+An AI-powered storytelling project built around one question: *what if things had happened differently?* The idea is to let people explore alternate realities through branching stories and interactive environments.
+
+- **Built with:** React, TypeScript, Three.js, React Three Fiber, Tailwind CSS, Gemini API, and Supabase
+- **[Explore the code](https://github.com/AnushkaNagar07/SplitReality)**
+- **[Visit the project](https://split-reality-bice.vercel.app/)**
 
 ### NUKKAD
-A hyperlocal marketplace concept connecting customers with nearby street vendors and small businesses through product discovery and dedicated customer and vendor experiences.
 
-- **Technologies:** React, TypeScript, Tailwind CSS, Express, Gemini API, Vite
-- **Code:** [GitHub repository](https://github.com/Printmyname07/NUKKAD)
-- **Live experience:** [nukkad-tau.vercel.app](https://nukkad-tau.vercel.app/)
+A hyperlocal marketplace concept that aims to make it easier to discover nearby street vendors and small businesses. It brings product discovery and customer/vendor experiences into one place.
 
-## Run locally
+- **Built with:** React, TypeScript, Tailwind CSS, Express, Gemini API, and Vite
+- **[Explore the code](https://github.com/Printmyname07/NUKKAD)**
+- **[Visit the project](https://nukkad-tau.vercel.app/)**
 
-You'll need [Node.js](https://nodejs.org/) and npm installed.
+These projects are part of my learning and building journey. I'm still improving, experimenting, and learning something new with each one.
 
-1. Clone the repository:
+## A few tools I used here
 
-   ```bash
-   git clone https://github.com/AnushkaNagar07/justAnushka-portfolio.git
-   cd justAnushka-portfolio
-   ```
+- **HTML, CSS, and JavaScript** for the structure, styling, and interactions
+- **GSAP** for animation and scroll-based movement
+- **Three.js** for the WebGL and 3D elements
+- **Vite** for the development setup and build process
+- **Lucide** for icons
 
-2. Install dependencies:
+## Run it on your machine
 
-   ```bash
-   npm install
-   ```
+If you'd like to explore the code locally, you'll need [Node.js](https://nodejs.org/) and npm.
 
-3. Start the development server:
+```bash
+git clone https://github.com/AnushkaNagar07/justAnushka-portfolio.git
+cd justAnushka-portfolio
+npm install
+npm run dev
+```
 
-   ```bash
-   npm run dev
-   ```
+Vite will print a local address in the terminal — open that in your browser.
 
-4. Open the local URL printed in your terminal (Vite usually uses `http://localhost:5173`).
-
-To create and preview a production build:
+To make a production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Personalising the content
+## Want to say hello?
 
-Most of the portfolio's editable profile content is centralised in:
-
-- `src/data/portfolio.js` — introduction, education details, skills, hobbies, and contact/social links.
-- `src/data/projects.js` — project descriptions, technology tags, and project links.
-- `src/data/codingStats.js` — coding profile/statistics configuration.
-
-Optional profile fields are intentionally left blank until the details are ready to be shared. Update the data files rather than changing the layout wherever possible.
-
-## Connect
-
-- **GitHub:** [@AnushkaNagar07](https://github.com/AnushkaNagar07)
+- **GitHub:** [AnushkaNagar07](https://github.com/AnushkaNagar07)
 - **LinkedIn:** [Anushka Nagar](https://www.linkedin.com/in/anushka--nagar/)
 - **Email:** [nagar.anushka07@gmail.com](mailto:nagar.anushka07@gmail.com)
 
 ---
 
-<div align="center">
-  <sub>Made with curiosity, code, and a little bit of experimentation.</sub>
-  <br />
-  <strong>justAnushka.</strong>
-</div>
+*Still learning, still building, and probably tweaking this portfolio again soon.*
+
+**— Anushka**
